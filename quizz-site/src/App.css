@@ -1,0 +1,94 @@
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(20, 20, 30, 0.6);
+  backdrop-filter: blur(12px);
+  color: #ffffff;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  z-index: 50;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 1.8rem;
+  background: linear-gradient(90deg, #00f5a0, #00d9f5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.home-btn {
+  background: linear-gradient(135deg, #00d4ff, #0077ff);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.home-btn:hover {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #00aaff, #0044ff);
+}
+
+/* Centering main content */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 64px);
+  padding: 2rem;
+}
+
+/* Start and Result screen */
+.start-screen,
+.result-screen {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(15px);
+  max-width: 550px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.start-screen h2,
+.result-screen h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #e6faff;
+  letter-spacing: 1px;
+}
+
+.start-btn,
+.restart-btn {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5);
+  color: black;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.start-btn:hover,
+.restart-btn:hover {
+  transform: scale(1.07);
+  background: linear-gradient(135deg, #00e0d0, #00aaff);
+  color: white;
+}

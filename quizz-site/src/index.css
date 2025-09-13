@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top left, #1a1a2e, #16213e, #0f3460);
+  color: #e0f7fa;
+  min-height: 100vh;
+}
+
+/* General Button */
+button {
+  cursor: pointer;
+  border: none;
+  padding: 14px 28px;
+  margin: 12px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+/* Quiz options */
+.option {
+  background: rgba(255, 255, 255, 0.1);
+  width: 100%;
+  margin: 0.6rem 0;
+  padding: 0.9rem 1rem;
+  text-align: left;
+  color: #ffffff;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.option:hover {
+  background: rgba(0, 217, 245, 0.15);
+  border: 1px solid #00d9f5;
+}
+
+.selected {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5);
+  color: black;
+  font-weight: bold;
+}
+
+/* Quiz container */
+.quiz-container {
+  max-width: 650px;
+  margin: 4rem auto;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Timer */
+.timer {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #00f5e1;
+  margin-bottom: 1rem;
+}
+
+/* Navigation buttons */
+.next-btn {
+  background: linear-gradient(135deg, #0077ff, #00d4ff);
+  color: white;
+}
+
+.prev-btn {
+  background: linear-gradient(135deg, #ff7eb3, #ff758c);
+  color: white;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #10b981, #34d399);
+  color: white;
+}
+
+.restart-btn,
+.start-btn {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5);
+  color: black;
+}
